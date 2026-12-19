@@ -1,0 +1,9 @@
+# Files the script creates when it runs
+seen_jobs.txt
+new_jobs.txt
+
+# Python cache
+__pycache__/
+
+# Never upload secrets
+.env
